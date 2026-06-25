@@ -1,4 +1,4 @@
-## Hey there, I´m Clau. I´m a neuroscientist.
+## Hey there, I´m Clau, a neuroscientist.
 
 For several years, I've been interested in everything related to physical and mental health. I had the opportunity to do a research stay at the Laboratory of Neuropsychiatry and Translational Neurotoxicology at the INB (National Institute of Neuroscience). The experience was very rewarding; I was involved in research projects on addiction using rodents, depression in humans, and neuromodulation in clinical settings. It has been fundamental, since psychiatry and personalized medicine are my main areas of interest.
 <!--
